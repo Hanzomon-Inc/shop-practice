@@ -1,0 +1,3 @@
+# Only the page goes into the build.
+*
+!index.html
